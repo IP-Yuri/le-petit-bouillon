@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Petit Bouillon | L'esprit de Paris</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="brand-signature">
+                <h1>LE PETIT BOUILLON</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section avyr-reveal">
+            <figure class="hero-background">
+                <div class="scrim"></div>
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuhZbJtxAAupejBxhg92xngxJwj6LavPHxm3egFCygsD1bg23HLclPe-Fb4D1d6FNm8JFU77VsVGDlWSKaPVfzBMS1POAclnqiZUqHc2s144uH-fwYd17_m78Qbcx39fxS--y5UZf6V1csEooDAkTOr5Zio8PKgVbRn5y6n-77Mnyk72mWmES1teqUecydAPG1c6jBFzc6QepOnoPDTv13moEsITIQG4RD-EWUGktk8JfSrAM9CKD6afVZT8uGHHblKQP3QUJbHw" alt="Cinematic dark wood Parisian bistro interior with brass accents" fetchpriority="high">
+            </figure>
+            
+            <div class="hero-content">
+                <h2 class="hero-title">L'ESPRIT DE PARIS</h2>
+                <p class="hero-subtitle">Une cuisine authentique, un cadre intemporel</p>
+                <a href="#reservation" class="btn-primary">RÉSERVER UNE TABLE ↓</a>
+            </div>
+        </section>
+
+        <section id="carte" class="menu-section">
+            <div class="section-container">
+                <header class="section-header avyr-reveal">
+                    <h2 class="section-title text-mahogany">Nos Classiques</h2>
+                    <hr class="decorative-line">
+                </header>
+
+                <div class="menu-grid">
+                    <article class="menu-item avyr-reveal delay-1">
+                        <header class="item-header">
+                            <h3 class="item-name">Œuf Mayonnaise</h3>
+                            <span class="item-price">40 DH</span>
+                        </header>
+                        <p class="item-desc">Recette héritage, moutarde de Dijon.</p>
+                    </article>
+
+                    <article class="menu-item avyr-reveal delay-2">
+                        <header class="item-header">
+                            <h3 class="item-name">Escargots de Bourgogne</h3>
+                            <span class="item-price">65 DH</span>
+                        </header>
+                        <p class="item-desc">Beurre persillé, ail frais.</p>
+                    </article>
+
+                    <article class="menu-item avyr-reveal delay-1">
+                        <header class="item-header">
+                            <h3 class="item-name">Steak Frites, Sauce Secrète</h3>
+                            <span class="item-price">120 DH</span>
+                        </header>
+                        <p class="item-desc">Entrecôte sélectionnée, frites maison.</p>
+                    </article>
+
+                    <article class="menu-item avyr-reveal delay-2">
+                        <header class="item-header">
+                            <h3 class="item-name">Profiteroles au Chocolat</h3>
+                            <span class="item-price">55 DH</span>
+                        </header>
+                        <p class="item-desc">Chocolat chaud, vanille Bourbon.</p>
+                    </article>
+                </div>
+
+                <figure class="menu-feature avyr-reveal">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE5bV2IB6qoqNA0epUt4-InEvcEItBR0-MC00mJ4NA4ic-G3tUFvgnt7cAn7HOSKHckw-dpLkk13b4u7X5s3chBo_yk3hnXfkRpuFBrgMfU4lA9bkeHyBYx578sXVrf3eqrD-1Vo19oigBbBpPRwGOCbOfKV7PMjVhRu6LcS6u-v9kzvUhN5vaARfEQrnQiYx37eaJRuw7w49xHFfZvkahDmmizPxx_DX4xXZ9-_G8CvFaaXA5at-BFPzJKKENtlBxYX5y13MoPg" alt="Gourmet steak frites with golden fries and sauce" loading="lazy">
+                </figure>
+
+                <div class="menu-action avyr-reveal">
+                    <button class="btn-outline">DÉCOUVRIR TOUTE LA CARTE</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation" class="reservation-section">
+            <div class="section-container">
+                <header class="section-header avyr-reveal">
+                    <h2 class="section-title text-cream">SÉCURISEZ VOTRE TABLE.</h2>
+                </header>
+
+                <form class="reservation-form avyr-reveal">
+                    <div class="form-grid">
+                        <fieldset class="input-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" class="input-minimal" placeholder="JEAN DUPONT" required>
+                        </fieldset>
+
+                        <fieldset class="input-group">
+                            <label for="datetime">Date & Heure</label>
+                            <input type="text" id="datetime" class="input-minimal" placeholder="24 OCTOBRE, 20:30" required>
+                        </fieldset>
+
+                        <fieldset class="input-group">
+                            <label for="guests">Nombre de convives</label>
+                            <input type="number" id="guests" class="input-minimal" placeholder="4" min="1" required>
+                        </fieldset>
+
+                        <fieldset class="input-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" class="input-minimal" placeholder="+212 600 000 000" required>
+                        </fieldset>
+                    </div>
+
+                    <div class="form-action">
+                        <button type="submit" class="btn-primary w-full md-auto">CONFIRMER L'INVITATION</button>
+                    </div>
+                </form>
+
+                <footer class="site-footer avyr-reveal">
+                    <p class="footer-copyright">LE PETIT BOUILLON © 2026 CASABLANCA</p>
+                    <nav class="footer-links">
+                        <a href="https://www.instagram.com/lepetitbouillon?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a>
+                    </nav>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
